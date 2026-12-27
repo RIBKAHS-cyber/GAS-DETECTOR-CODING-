@@ -1,8 +1,8 @@
 // SMART MULTI-GAS LEAKAGE DETECTION SYSTEM
 // MQ-2 + MQ-4 + Arduino Uno
 
-const int MQ2_PIN = A0;
-const int MQ4_PIN = A1;
+const int MQ2_PIN = A5;
+const int MQ4_PIN = A4;
 
 const int GREEN_LED = 8;
 const int RED_LED = 9;
